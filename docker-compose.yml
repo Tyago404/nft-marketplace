@@ -1,0 +1,6 @@
+services:
+  nextjs:
+    container_name: nft-marketplace-nextjs
+    build: .
+    ports:
+      - "3000:3000"

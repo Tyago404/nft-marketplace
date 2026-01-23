@@ -25,7 +25,9 @@ export default function Home() {
       </Head>
       <div
         className={`${styles.page} ${geistSans.variable} ${geistMono.variable}`}
-      ></div>
+
+      >
+      </div>
     </>
   );
 }
